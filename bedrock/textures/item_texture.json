@@ -1,0 +1,171 @@
+{
+ "resource_pack_name": "compactados_potatos",
+ "texture_name": "atlas.items",
+ "texture_data": {
+  "compactados_pedregulho_1x": {
+   "textures": "textures/items/compactados/pedregulho_1x"
+  },
+  "compactados_pedregulho_2x": {
+   "textures": "textures/items/compactados/pedregulho_2x"
+  },
+  "compactados_pedregulho_3x": {
+   "textures": "textures/items/compactados/pedregulho_3x"
+  },
+  "compactados_pedregulho_4x": {
+   "textures": "textures/items/compactados/pedregulho_4x"
+  },
+  "compactados_pedregulho_5x": {
+   "textures": "textures/items/compactados/pedregulho_5x"
+  },
+  "compactados_ardosia_1x": {
+   "textures": "textures/items/compactados/ardosia_1x"
+  },
+  "compactados_ardosia_2x": {
+   "textures": "textures/items/compactados/ardosia_2x"
+  },
+  "compactados_ardosia_3x": {
+   "textures": "textures/items/compactados/ardosia_3x"
+  },
+  "compactados_ardosia_4x": {
+   "textures": "textures/items/compactados/ardosia_4x"
+  },
+  "compactados_ardosia_5x": {
+   "textures": "textures/items/compactados/ardosia_5x"
+  },
+  "compactados_pedra_1x": {
+   "textures": "textures/items/compactados/pedra_1x"
+  },
+  "compactados_pedra_2x": {
+   "textures": "textures/items/compactados/pedra_2x"
+  },
+  "compactados_pedra_3x": {
+   "textures": "textures/items/compactados/pedra_3x"
+  },
+  "compactados_pedra_4x": {
+   "textures": "textures/items/compactados/pedra_4x"
+  },
+  "compactados_pedra_5x": {
+   "textures": "textures/items/compactados/pedra_5x"
+  },
+  "compactados_andesito_1x": {
+   "textures": "textures/items/compactados/andesito_1x"
+  },
+  "compactados_andesito_2x": {
+   "textures": "textures/items/compactados/andesito_2x"
+  },
+  "compactados_andesito_3x": {
+   "textures": "textures/items/compactados/andesito_3x"
+  },
+  "compactados_andesito_4x": {
+   "textures": "textures/items/compactados/andesito_4x"
+  },
+  "compactados_andesito_5x": {
+   "textures": "textures/items/compactados/andesito_5x"
+  },
+  "compactados_diorito_1x": {
+   "textures": "textures/items/compactados/diorito_1x"
+  },
+  "compactados_diorito_2x": {
+   "textures": "textures/items/compactados/diorito_2x"
+  },
+  "compactados_diorito_3x": {
+   "textures": "textures/items/compactados/diorito_3x"
+  },
+  "compactados_diorito_4x": {
+   "textures": "textures/items/compactados/diorito_4x"
+  },
+  "compactados_diorito_5x": {
+   "textures": "textures/items/compactados/diorito_5x"
+  },
+  "compactados_granito_1x": {
+   "textures": "textures/items/compactados/granito_1x"
+  },
+  "compactados_granito_2x": {
+   "textures": "textures/items/compactados/granito_2x"
+  },
+  "compactados_granito_3x": {
+   "textures": "textures/items/compactados/granito_3x"
+  },
+  "compactados_granito_4x": {
+   "textures": "textures/items/compactados/granito_4x"
+  },
+  "compactados_granito_5x": {
+   "textures": "textures/items/compactados/granito_5x"
+  },
+  "compactados_tufo_1x": {
+   "textures": "textures/items/compactados/tufo_1x"
+  },
+  "compactados_tufo_2x": {
+   "textures": "textures/items/compactados/tufo_2x"
+  },
+  "compactados_tufo_3x": {
+   "textures": "textures/items/compactados/tufo_3x"
+  },
+  "compactados_tufo_4x": {
+   "textures": "textures/items/compactados/tufo_4x"
+  },
+  "compactados_tufo_5x": {
+   "textures": "textures/items/compactados/tufo_5x"
+  },
+  "compactados_terra_1x": {
+   "textures": "textures/items/compactados/terra_1x"
+  },
+  "compactados_terra_2x": {
+   "textures": "textures/items/compactados/terra_2x"
+  },
+  "compactados_terra_3x": {
+   "textures": "textures/items/compactados/terra_3x"
+  },
+  "compactados_terra_4x": {
+   "textures": "textures/items/compactados/terra_4x"
+  },
+  "compactados_terra_5x": {
+   "textures": "textures/items/compactados/terra_5x"
+  },
+  "compactados_cascalho_1x": {
+   "textures": "textures/items/compactados/cascalho_1x"
+  },
+  "compactados_cascalho_2x": {
+   "textures": "textures/items/compactados/cascalho_2x"
+  },
+  "compactados_cascalho_3x": {
+   "textures": "textures/items/compactados/cascalho_3x"
+  },
+  "compactados_cascalho_4x": {
+   "textures": "textures/items/compactados/cascalho_4x"
+  },
+  "compactados_cascalho_5x": {
+   "textures": "textures/items/compactados/cascalho_5x"
+  },
+  "compactados_areia_1x": {
+   "textures": "textures/items/compactados/areia_1x"
+  },
+  "compactados_areia_2x": {
+   "textures": "textures/items/compactados/areia_2x"
+  },
+  "compactados_areia_3x": {
+   "textures": "textures/items/compactados/areia_3x"
+  },
+  "compactados_areia_4x": {
+   "textures": "textures/items/compactados/areia_4x"
+  },
+  "compactados_areia_5x": {
+   "textures": "textures/items/compactados/areia_5x"
+  },
+  "compactados_netherrack_1x": {
+   "textures": "textures/items/compactados/netherrack_1x"
+  },
+  "compactados_netherrack_2x": {
+   "textures": "textures/items/compactados/netherrack_2x"
+  },
+  "compactados_netherrack_3x": {
+   "textures": "textures/items/compactados/netherrack_3x"
+  },
+  "compactados_netherrack_4x": {
+   "textures": "textures/items/compactados/netherrack_4x"
+  },
+  "compactados_netherrack_5x": {
+   "textures": "textures/items/compactados/netherrack_5x"
+  }
+ }
+}
